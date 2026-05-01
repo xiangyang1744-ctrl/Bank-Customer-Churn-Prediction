@@ -20,7 +20,7 @@
 * `Churn_Modelling.csv` - (说明：因合规要求，此处不提供真实行内数据，请使用 Kaggle 开源数据集复现)。
 
 ## 💡 核心业务洞察 (Key Insights)
-![SHAP归因结果图](D://智子//五一项目//项目一//结果图.png)
+<img width="765" height="859" alt="结果图" src="https://github.com/user-attachments/assets/7610b93c-dfeb-4a96-ac1f-1817e4d67fd1" />
 通过 SHAP 归因发现：
 1. **单一产品客户是重灾区**：缺乏交叉销售的客户转换成本极低。
 2. **年龄分层的需求断裂**：中老年客群流失率显著上升，亟需优化适老化金融服务或提供稳健型理财产品锁客。
